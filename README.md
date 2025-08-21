@@ -13,6 +13,8 @@ A unorganised list of links to scrap mechanic related tools.
 
 [Scrap Mechanic Converter](https://github.com/QuestionableM/SM-Converter) - Convert blueprints and tiles into 3D models
 
+[Scrap Image](https://newms34.github.io/scrapImage/) - Converts an image to a blueprint to load in game ([Github](https://github.com/Newms34/scrapImage))
+
 [Scrap Mechanic Seed Tool](https://github.com/FxMorin/ScrapMechanicSeedTool) - Edit the seed of a world
 
 [Scrap Mechanic Logic Gate Simulator](https://stevebenz.github.io/ScrapMechanicLogicGateSimulator/) - Simulate Logic Gates ([Github](https://github.com/SteveBenz/ScrapMechanicLogicGateSimulator))
